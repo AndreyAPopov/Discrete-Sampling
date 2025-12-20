@@ -1,0 +1,11 @@
+*.csv
+*.asv
+.DS_Store
++old
+hmm.m
+hmm2.m
+testhistogram.m
+testM.m
+/+uncertainty
+testengmfresults.mat
++experiments/test.m
